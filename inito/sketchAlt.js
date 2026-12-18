@@ -12,9 +12,9 @@ async function setup() {
     saveRequested = true;
   });
 
-  img = await loadImage('/assets/card_front_HD.png');
-  img2 = await loadImage('/assets/card_in_alt.png');
-  backImg = await loadImage('/assets/card_back.png');
+  img = await loadImage('assets/card_front_HD.png');
+  img2 = await loadImage('assets/card_in_alt.png');
+  backImg = await loadImage('assets/card_back.png');
 }
 
 function draw() {
