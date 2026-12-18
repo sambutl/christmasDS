@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sketch</title>
+
+    <link rel="stylesheet" type="text/css" href="../style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/p5@2.4.0/lib/p5.min.js"></script>
+
+    <!----- <script src="libraries/p5.min.js"></script>
+    <script src="libraries/p5.sound.min.js"></script> ----->
+  </head>
+
+<body>
+  <main>
+    <div id="sketch"></div>
+    <div class="controls">
+      <label for="open">Open</label>
+      <input type="range" id="open" min="0" max="130" value="0">
+      <button type="button" id="save">Save the moment</button>
+    </div>
+  </main>
+  <script src="sketchAlt.js"></script>
+</body>
+
+<button type="button" id="intro"
+  onclick="this.classList.add('fade')"
+  ontransitionend="if (event.propertyName === 'opacity') this.remove()">
+Pan and rotate with mouse and scroll</br>Click to unwrap your card...
+</button>
+
+<div class="snow" aria-hidden="true"></div>
+
+</html>
