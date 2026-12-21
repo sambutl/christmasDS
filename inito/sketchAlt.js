@@ -27,7 +27,7 @@ function draw() {
   // back
   push();
   fill(255);
-  box(300, 400, 2);
+  box(300, 400, 2.1);
 
   translate(0, 0, 1.5);
   texture(img2);
